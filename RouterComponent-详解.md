@@ -45,7 +45,7 @@ val user = userService.getUser(1)
 
 
 
-### 服务降级（开发调试）
+### 服务降级
 
 ##### 主动降级
 
