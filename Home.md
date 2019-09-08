@@ -49,7 +49,7 @@ val accountServiceDelegate = GDelegateCenter.AccountService(context)
 
 ### 特点
 
-1. 支持[AndroidX]()、支持 Java 和 Kotlin。
+1. 支持[AndroidX](https://github.com/taoweiji/ActivityRouter/wiki#使用教程)、支持 Java 和 Kotlin。
 2. 支持[Flutter]()、[Hybrid H5]()混合项目，可以通过URL调用原生模块获取服务数据、跳转Activity。
 3. 支持多Module项目、[多工程项目]()；多工程项目支持多scheme。
 4. Activity 跳转支持设置默认转场动画，支持设置单次转场动画，支持指定 Flag，支持[多级跳转]()。
