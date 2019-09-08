@@ -50,8 +50,8 @@ val accountServiceDelegate = GDelegateCenter.AccountService(context)
 ### 特点
 
 1. 支持[AndroidX](#使用教程)、支持 Java 和 Kotlin。
-2. 支持[Flutter](https://github.com/taoweiji/grouter-android/wiki/RouterActivity-详解#支持flutter)、[Hybrid H5](https://github.com/taoweiji/grouter-android/wiki/RouterActivity-详解#hybrid-h5)混合项目，可以通过URL调用原生模块获取服务数据、跳转Activity。
-3. 支持多Module项目、[多工程项目]()；多工程项目支持多scheme。
+2. 支持[Flutter](https://github.com/taoweiji/grouter-android/wiki/支持多工程项目&混合工程#flutter)、[Hybrid H5](https://github.com/taoweiji/grouter-android/wiki/支持多工程项目&混合工程#hybrid-h5)混合项目，可以通过URL调用原生模块获取服务数据、跳转Activity。
+3. 支持多Module项目、[多工程项目](https://github.com/taoweiji/grouter-android/wiki/支持多工程项目&混合工程)；多工程项目支持多scheme。
 4. Activity 跳转支持设置默认转场动画，支持设置单次转场动画，支持指定 Flag，支持[多级跳转](https://github.com/taoweiji/grouter-android/wiki/RouterActivity-详解#多级跳转)。
 5. Activity、Fragment、Task支持[参数注入]()，无需手动解析参数。
 6. 提供RouterComponent、RouterTask、RouterDelegate三种强大的组件间调用服务组件。
