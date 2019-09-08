@@ -49,10 +49,10 @@ val accountServiceDelegate = GDelegateCenter.AccountService(context)
 
 ### 特点
 
-1. 支持[AndroidX](https://github.com/taoweiji/ActivityRouter/wiki#使用教程)、支持 Java 和 Kotlin。
-2. 支持[Flutter](https://github.com/taoweiji/ActivityRouter/wiki/RouterActivity-详解#支持flutter)、[Hybrid H5](https://github.com/taoweiji/ActivityRouter/wiki/RouterActivity-详解#hybrid-h5)混合项目，可以通过URL调用原生模块获取服务数据、跳转Activity。
+1. 支持[AndroidX](#使用教程)、支持 Java 和 Kotlin。
+2. 支持[Flutter](https://github.com/taoweiji/grouter-android/wiki/RouterActivity-详解#支持flutter)、[Hybrid H5](https://github.com/taoweiji/grouter-android/wiki/RouterActivity-详解#hybrid-h5)混合项目，可以通过URL调用原生模块获取服务数据、跳转Activity。
 3. 支持多Module项目、[多工程项目]()；多工程项目支持多scheme。
-4. Activity 跳转支持设置默认转场动画，支持设置单次转场动画，支持指定 Flag，支持[多级跳转](https://github.com/taoweiji/ActivityRouter/wiki/RouterActivity-详解#多级跳转)。
+4. Activity 跳转支持设置默认转场动画，支持设置单次转场动画，支持指定 Flag，支持[多级跳转](https://github.com/taoweiji/grouter-android/wiki/RouterActivity-详解#多级跳转)。
 5. Activity、Fragment、Task支持[参数注入]()，无需手动解析参数。
 6. 提供RouterComponent、RouterTask、RouterDelegate三种强大的组件间调用服务组件。
 7. 支持[生成HTML文档]()和导入RAP，方便查询。
@@ -61,7 +61,7 @@ val accountServiceDelegate = GDelegateCenter.AccountService(context)
 10. 提供 [IDEA 插件]()，支持快捷跳转到目标类，支持 Java 和 Kotlin。
 11. 使用Gradle插件注册Module模块，简化配置。
 13. RouterComponent支持获取Fragment。
-13. 支持从外部浏览器和[其它APP打开内部Activity](https://github.com/taoweiji/ActivityRouter/wiki/RouterActivity-详解#支持外部app浏览器打开内部-activity)。
+13. 支持从外部浏览器和[其它APP打开内部Activity](https://github.com/taoweiji/grouter-android/wiki/RouterActivity-详解#支持外部app浏览器打开内部-activity)。
 
  
 
@@ -155,7 +155,7 @@ GActivityCenter.UserActivity().user(User(1,"Wiki")).start(context)
 
 > RouterField参数支持类型：int、long、float、double、boolean、Integer、Long、Double、Float、Boolean、String、int[]、long[]、float[]、double[]、boolean[]、String[]、可序列化List、可序列化Object
 
-[详细文档]()
+[详细文档](https://github.com/taoweiji/grouter-android/wiki/RouterActivity-详解)
 
 ### @RouterTask
 
@@ -199,7 +199,7 @@ val text = response.string()
 >
 > 如果是方式二和方式三，支持任意类型参数。
 
-[详细文档]()
+[详细文档](https://github.com/taoweiji/grouter-android/wiki/RouterTask-详解)
 
 ### @RouterComponent
 
@@ -238,7 +238,7 @@ val userService = GComponentCenter.UserServiceImpl()
 val user = userService.getUser(1)
 ```
 
-[详细文档]()
+[详细文档](https://github.com/taoweiji/grouter-android/wiki/RouterComponent-详解)
 
 ### @RouterDelegate
 
@@ -265,7 +265,7 @@ val accountServiceDelegate = GDelegateCenter.AccountService(context)
 val user = accountServiceDelegate.login("","")
 ```
 
-[详细文档]()
+[详细文档](https://github.com/taoweiji/grouter-android/wiki/RouterDelegate-详解)
 
 ### 异常处理（一定要注意）
 

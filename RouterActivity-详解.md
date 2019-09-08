@@ -159,7 +159,7 @@ class WebViewActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_web_view)
         web_view.settings.javaScriptEnabled = true
-        web_view.addJavascriptInterface(GRouterJavascriptInterface(this, web_view), "grouter")
+        web_view.addJavascriptInterface(GRouterJavascriptInterface(this), "grouter")
         web_view.webChromeClient = WebChromeClient()
         web_view.loadUrl("file:///android_asset/grouter_example.html")
     }
