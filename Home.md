@@ -118,7 +118,7 @@ apply plugin: 'grouter'
 在 MyApplication 进行初始化
 
 ```kotlin
-// 需要根据项目使用的json序列化框架实现序列化，下面的fastjson的序列化方案
+// fastjson
 GRouter.setSerialization(object : GRouter.Serialization {
     override fun serialize(any: Any): String {
         return JSON.toJSONString(any)
@@ -130,6 +130,21 @@ GRouter.setSerialization(object : GRouter.Serialization {
         return JSON.parseArray(json, clazz)
     }
 })
+// GSON 
+GRouter.setSerialization(object : GRouter.Serialization{
+//    var gson = Gson()
+//    override fun serialize(any: Any?): String {
+//        return gson.toJson(any)
+//    }
+//
+//    override fun <T : Any?> deserializeObject(json: String?, clazz: Class<T>?): T {
+//        return gson.fromJson(json,clazz)
+//    }
+//
+//    override fun <T : Any?> deserializeList(json: String?, clazz: Class<T>?): MutableList<T> {
+//        return gson.fromJson(json, TypeToken.getParameterized(List::class.java,clazz).type)
+//    }
+//})
 GRouter.getInstance().init(this, BuildConfig.BUILD_TYPE, null)
 ```
 
