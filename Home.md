@@ -283,7 +283,7 @@ val user = accountServiceDelegate.login("","")
 ./gradlew GRouterFixRelease
 ```
 
-### IDEA 插件
+### IDEA插件
 
 在 Android Studio 的 Plugins 搜索`GRouter` 下载即可。
 
