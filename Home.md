@@ -136,11 +136,9 @@ GRouter.setSerialization(object : GRouter.Serialization {
 //    override fun serialize(any: Any?): String {
 //        return gson.toJson(any)
 //    }
-//
 //    override fun <T : Any?> deserializeObject(json: String?, clazz: Class<T>?): T {
 //        return gson.fromJson(json,clazz)
 //    }
-//
 //    override fun <T : Any?> deserializeList(json: String?, clazz: Class<T>?): MutableList<T> {
 //        return gson.fromJson(json, TypeToken.getParameterized(List::class.java,clazz).type)
 //    }
