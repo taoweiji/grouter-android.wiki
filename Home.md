@@ -131,7 +131,7 @@ GRouter.setSerialization(object : GRouter.Serialization {
     }
 })
 // GSON 
-GRouter.setSerialization(object : GRouter.Serialization{
+//GRouter.setSerialization(object : GRouter.Serialization{
 //    var gson = Gson()
 //    override fun serialize(any: Any?): String {
 //        return gson.toJson(any)
