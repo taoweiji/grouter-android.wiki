@@ -100,7 +100,7 @@ buildscript {
         jcenter()
     }
     dependencies {
-        classpath 'com.grouter:grouter-gradle-plugin:+'
+        classpath 'io.github.taoweiji.grouter:grouter-gradle-plugin:+'
     }
 }
 allprojects {
