@@ -1,4 +1,5 @@
-[![Download](https://api.bintray.com/packages/grouter/maven/grouter/images/download.svg)](https://bintray.com/grouter/maven/grouter/_latestVersion)
+[![Maven Central](https://img.shields.io/maven-central/v/io.github.taoweiji.grouter/grouter)](https://search.maven.org/search?q=io.github.taoweiji.grouter)
+
 
 ## GRouter - 为Android组件化开发而生的路由框架
 
@@ -99,7 +100,7 @@ buildscript {
         jcenter()
     }
     dependencies {
-        classpath 'com.grouter:grouter-gradle-plugin:1.0.0'
+        classpath 'com.grouter:grouter-gradle-plugin:+'
     }
 }
 allprojects {
